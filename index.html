@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Under Construction (fejlesztés alatt)</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+body,h1,h2,h3,h4,h5 {font-family: "Poppins", sans-serif}
+body {font-size:16px;}
+.w3-half img{margin-bottom:-6px;margin-top:16px;opacity:0.8;cursor:pointer}
+.w3-half img:hover{opacity:1}
+</style>
+</head>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-lime w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:300px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-hide-large w3-display-topleft" style="width:100%;font-size:22px">Close Menu</a>
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b> energreen </h3> _______________ </b>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#accountancy" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Accountancy</a> 
+    <a href="#eu" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">EU</a> 
+    <a href="#biosphere" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Biosphere & Energy</a> 
+    <a href="#subscribe" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Subscribe</a> 
+    <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Contact</a>
+	<br>
+	 _______________
+	<br>
+	upcoming topics: BI, tax, global
+  </div>
+</nav>
+
+<!-- Top menu on small screens -->
+<header class="w3-container w3-top w3-hide-large w3-lime w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-lime w3-margin-right" onclick="w3_open()">☰</a>
+  <span>energreen</span>
+</header>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:340px;margin-right:40px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="accountancy">
+    <h1 class="w3-jumbo"><b>energreen:</b></h1>
+    <h1 class="w3-xxxlarge w3-text-lime"><b>Accountancy</b></h1>
+    <hr style="width:50px;border:5px solid lime" class="w3-round">
+  </div>
+  
+  <!-- Photo grid (modal) -->
+  <div class="w3-row-padding">
+    <div class="w3-half">
+      <img src="gaap.jpg" style="width:100%" onclick="onClick(this)" alt="picture placeholder GAAP">
+      <img src="ifrs.jpg" style="width:100%" onclick="onClick(this)" alt="picture placeholder IFRS">
+      <img src="oecd.jpg" style="width:100%" onclick="onClick(this)" alt="picture placeholder OECD">
+    </div>
+
+    <div class="w3-half">
+      <img src="ACCA.jpg" style="width:100%" onclick="onClick(this)" alt="picture placeholder ACCA">
+      <img src="iaasb.jpg" style="width:100%" onclick="onClick(this)" alt="picture placeholder IAASB">
+      <img src="/images/claudio-schwarz-BH_rfMoUr34-unsplash.jpg" style="width:100%" onclick="onClick(this)" alt="TAX">
+    </div>
+  </div>
+
+  <!-- Modal for full size images on click-->
+  <div id="modal01" class="w3-modal w3-black" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
+      <img id="img01" class="w3-image">
+      <p id="caption"></p>
+    </div>
+  </div>
+
+  <!-- EU -->
+  <div class="w3-container" id="eu" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-lime"><b>EU.</b></h1>
+    <hr style="width:50px;border:5px solid lime" class="w3-round">
+    <p>The big family we are. The melting pot.</p>
+    <p>The latest news from the European Parliament and related organisations, the basic structure of the European Union. The role of OECD in the EU.
+    </p>
+	
+	<div class="w3-row-padding w3-grayscale">
+    <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>The Corporate Sustainability Due Diligence Directive</h3>
+          <p class="w3-opacity">CSDDD</p>
+          <p>Learn about the six steps deined by the OECD</p>
+        </div>
+      </div>
+    </div>
+	<br>
+	<!-- <div class="w3-row-padding w3-grayscale"> -->
+    <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Greenhouse Gas Accounting - Category 1</h3>
+          <p class="w3-opacity">Purchased Goods and Services</p>
+          <p>Methods: Supplier-specific, Hybrid, Average-data, Spend-based</p>
+        </div>
+      </div>
+    </div>
+	<!-- <div class="w3-row-padding w3-grayscale"> -->
+    <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Greenhouse Gas Accounting - Category 2<br>  <br></h3>
+          <p class="w3-opacity">Capital Goods</p>
+          <p>Methods: Supplier-specific, Hybrid, Average-data, Spend-based </p>
+        </div>
+      </div>
+    </div>
+	<!-- <div class="w3-row-padding w3-grayscale"> -->
+   <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Greenhouse Gas Accounting - Category 3- FERA</h3>
+          <p class="w3-opacity">Fuel- and Energy-Related Activities</p>
+          <p>Methods: Supplier-specific, Hybrid, Average-data</p>
+        </div>
+      </div>
+    </div>
+	<!-- <div class="w3-row-padding w3-grayscale"> -->
+    <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Greenhouse Gas Accounting - Category 4</h3>
+          <p class="w3-opacity">Upstream Transportation nad Distribution</p>
+          <p>Fuel-based, Distance-based, Spend-based</p>
+        </div>
+      </div>
+    </div>
+	 <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Greenhouse Gas Accounting - Category 5</h3>
+          <p class="w3-opacity">Waste Generated in Operation</p>
+          <p>Supplier-specific method, Waste-specific method, Average-data method</p>
+        </div>
+      </div>
+     </div>
+	</div>
+	 <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>The European Reporting Standards</h3>
+          <p class="w3-opacity">Waste Generated in Operation</p>
+          <p>The standards cover the full range of environmental, social, and governance issues, including climate change, biodiversity and human rights. (finance.ec.europa.eu)</p>
+        </div>
+      </div>
+    </div>
+	<div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Global Reporting Initiative-GRI</h3>
+          <p class="w3-opacity">GRI (Global Reporting Initiative) is the independent, international organization that helps businesses and other organizations take responsibility for their impacts, by providing them with the global common language to communicate those impacts.</p>
+          <p>(globalreporting.org)</p>
+        </div>
+	  </div>
+    </div>
+	<div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Centre for the Promotion of Imports from developing countries-CBI</h3>
+          <p class="w3-opacity"> Strengthening the social, economic and environmental sustainability of Small and Medium-sized Enterprises (SMEs) in developing countries by connecting SMEs to European and regional markets.</p>
+          <p>(cbi.eu)</p>
+        </div>
+      </div>
+     </div>
+    
+  </div>
+  
+  <!-- Biosphere -->
+  <div class="w3-container" id="biosphere" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-lime"><b>Biosphere & Energy.</b></h1>
+    <hr style="width:50px;border:5px solid lime" class="w3-round">
+    <p>Viva la Vida! The big house we live in.</p>
+    <p>In this section you will be educated on how to be self-sufficient and how to contribute to the maintanence of our planet. Tips for plant moms. The 'Caslimera Project'.
+    </p>
+    <p><b>Top Trending topics:</b>:</p>
+  </div>
+   <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>The European Reporting Standards</h3>
+          <p class="w3-opacity">Waste Generated in Operation</p>
+          <p>The standards cover the full range of environmental, social, and governance issues, including climate change, biodiversity and human rights. (finance.ec.europa.eu)</p>
+        </div>
+      </div>
+    </div>
+
+  <!-- The bio news -->
+  <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/images/ryan-song-0ZN-fZOyV7c-unsplash.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Quality Management System - QMS </h3>
+          <p class="w3-opacity">A quality management system (QMS) is a structured framework that defines and documents an organization’s processes, procedures, and responsibilities for achieving quality policies, practices, and objectives. The goal of a QMS is to reduce waste, increase efficiency, and improve customer satisfaction. </p>
+          <p>asq.org</p>
+        </div>
+      </div>
+    </div>
+  <div class="w3-row-padding w3-grayscale">
+    <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team2.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Plastic-free</h3>
+          <p class="w3-opacity">The latest BPA regulations</p>
+          <p>Have you heard about 'Plastic Free July?' Do you know the effects of bisphenol on animals, on the environment and on the human body?</p>
+        </div>
+      </div>
+    </div>
+    <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/w3images/team1.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>ESG</h3>
+          <p class="w3-opacity">The latest ESG News</p>
+          <p>lime bonds, Transition bonds, Social bonds, sustainability bonds, Sustainability-linked bonds. </p>
+        </div>
+      </div>
+    </div>
+    <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/images/ryan-song-0ZN-fZOyV7c-unsplash.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>British Petrol's transition to sustainability </h3>
+          <p class="w3-opacity">The transition from fossil fuels to Sustainability and Securing Energy</p>
+          <p>The UK Government is now accelerating the transition from fossil fuels and securing energy supplies</p>
+        </div>
+      </div>
+    </div>
+	 <div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/images/ryan-song-0ZN-fZOyV7c-unsplash.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Methane Tax in Denmark</h3>
+          <p class="w3-opacity">Methane Tax in Denmark</p>
+          <p>Because tax regulations can be so much fun.</p>
+        </div>
+      </div>
+    </div>
+	<div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/images/ryan-song-0ZN-fZOyV7c-unsplash.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Green Finance - The risks</h3>
+          <p class="w3-opacity">Central banks and financial regulators are starting to factor in climate change.</p>
+          <p> (imf.org)</p>
+        </div>
+      </div>
+    </div>
+	<div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/images/ryan-song-0ZN-fZOyV7c-unsplash.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>Energy trading</h3>
+          <p class="w3-opacity">Learn about the basics of energy commodities</p>
+          <p>Renewable energy (solar, wind, hydropower, and geothermal energy ) and non-renewable energy (oil, natural gas, coal, and nuclear energy)</p>
+        </div>
+      </div>
+    </div>
+	
+	<div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/images/ryan-song-0ZN-fZOyV7c-unsplash.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>EPA Laws and Regulations by sector : Chapter 1</h3>
+          <p class="w3-opacity"> Agriculture </p>
+          <p>Laws and Regulations: for Air, General, Pesticides, Water</p>
+        </div>
+      </div>
+    </div>
+	
+	<div class="w3-col m4 w3-margin-bottom">
+      <div class="w3-light-grey">
+        <img src="/images/ryan-song-0ZN-fZOyV7c-unsplash.jpg" alt="picture placeholder" style="width:100%">
+        <div class="w3-container">
+          <h3>The Cassandra Program</h3>
+          <p class="w3-opacity">The aim of the Cassandra Program is to help any organisation, community or individuals to be prepared for future challenges..</p>
+          <p>The mission of the Cassandra Program is to prepare any organization, community, or individual for the fact that, as a result of the combined effects of countless factors, our living conditions will change significantly, and in order to maintain a livable life, we must adapt to the new conditions to the best of our knowledge and intentions. (cassandraprogram.info)</p>
+        </div>
+      </div>
+    </div>
+	
+	
+  </div>
+  
+  
+
+  <!-- VIP content / Pricing Tables -->
+  <div class="w3-container" id="subscribe" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-amber"><b>Subscribe.</b></h1>
+    <hr style="width:50px;border:5px solid lime" class="w3-round">
+    <p>soon - You can have an access to advanced contents by becoming a member!</p>
+  </div>
+
+  <div class="w3-row-padding">
+    <div class="w3-half w3-margin-bottom">
+      <ul class="w3-ul w3-light-grey w3-center">
+        <li class="w3-dark-grey w3-xlarge w3-padding-32">Basic</li>
+        <li class="w3-padding-16">Daily Newsletter</li>
+        <li class="w3-padding-16">Weekly Newsletter</li>
+        <li class="w3-padding-16">Monthy Newsletter</li>
+        <li class="w3-padding-16">More articles</li>
+        <li class="w3-padding-16">Demo courses</li>
+        <li class="w3-padding-16">
+          <h2>$ 199</h2>
+          <span class="w3-opacity">per year</span>
+        </li>
+        <li class="w3-light-grey w3-padding-24">
+          <button class="w3-button w3-white w3-padding-large w3-hover-black">Sign Up</button>
+        </li>
+      </ul>
+    </div>
+        
+    <div class="w3-half">
+      <ul class="w3-ul w3-light-grey w3-center">
+        <li class="w3-lime w3-xlarge w3-padding-32">Pro</li>
+        <li class="w3-padding-16">Daily Newsletter</li>
+        <li class="w3-padding-16">Weekly Newsletter</li>
+        <li class="w3-padding-16">Monthy Newsletter</li>
+        <li class="w3-padding-16">Extra articles</li>
+        <li class="w3-padding-16">Extra courses</li>
+        <li class="w3-padding-16">
+          <h2>$ 249</h2>
+          <span class="w3-opacity">per year</span>
+        </li>
+        <li class="w3-light-grey w3-padding-24">
+          <button class="w3-button w3-lime w3-padding-large w3-hover-black">Sign Up</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+  
+  <!-- Contact -->
+  <div class="w3-container" id="contact" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-lime"><b>Contact.</b></h1>
+    <hr style="width:50px;border:5px solid lime" class="w3-round">
+    <p>Do you want to express your opinion or collaborate? Fill out the form and fill me in with the details :) I love meeting new people!</p>
+    <form action="/action_page.php" target="_blank">
+      <div class="w3-section">
+        <label>Name</label>
+        <input class="w3-input w3-border" type="text" name="Name" required>
+      </div>
+      <div class="w3-section">
+        <label>Email</label>
+        <input class="w3-input w3-border" type="text" name="Email" required>
+      </div>
+      <div class="w3-section">
+        <label>Message</label>
+        <input class="w3-input w3-border" type="text" name="Message" required>
+      </div>
+      <button type="submit" class="w3-button w3-block w3-padding-large w3-lime w3-margin-bottom">Send Message</button>
+    </form>  
+  </div>
+
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Explore <a href="https://www.oecd.org/" title="OECD.org" target="_blank" class="w3-hover-opacity">this link to find more information</a></p></div>
+
+<script>
+// Script to open and close sidebar
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+ 
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+}
+</script>
+
+</body>
+</html>
